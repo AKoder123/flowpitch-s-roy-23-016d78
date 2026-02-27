@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="blue">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark light">
+  <title>FlowPitch</title>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Background layers for flair -->
+  <div class="bg" id="bgLayers" aria-hidden="true">
+    <div class="bg-layer gradient"></div>
+    <div class="bg-layer dots"></div>
+    <div class="bg-layer beams"></div>
+  </div>
+
+  <!-- Top Navigation (fixed) -->
+  <header class="topbar" role="banner">
+    <div class="nav-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"></div>
+        <span id="brandTitle" class="brand-title"></span>
+      </div>
+      <div class="nav-actions">
+        <button id="exportPdfBtn" type="button" class="btn primary">Export PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Deck container -->
+  <main id="deck" class="deck" tabindex="0" role="region" aria-label="Presentation Deck">
+    <div id="slides" class="slides"></div>
+  </main>
+
+  <!-- Hints overlay -->
+  <div class="hints" aria-hidden="true">
+    <div class="hint-card">
+      <span class="keys"><kbd>Space</kbd> or <kbd>←</kbd>/<kbd>→</kbd></span>
+      <span class="txt">to navigate</span>
+    </div>
+  </div>
+
+  <script defer src="app.js"></script>
+</body>
+</html>

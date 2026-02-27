@@ -1,0 +1,153 @@
+{
+  "meta": {
+    "deckId": "s_roy_23",
+    "title": "Shirsho S Roy",
+    "theme": "blue"
+  },
+  "slides": [
+    {
+      "type": "title",
+      "headline": "Shirsho S Roy",
+      "subheadline": "Civil Engineering Student — Monash University",
+      "bullets": [
+        "Sunbury, VIC",
+        "shirsho03@gmail.com",
+        "+61 415 950 736"
+      ]
+    },
+    {
+      "type": "section",
+      "headline": "Profile"
+    },
+    {
+      "type": "content",
+      "headline": "About Me",
+      "subheadline": "Adaptable, collaborative, fast learner",
+      "bullets": [
+        "Third‑year Civil Engineering (Honours)",
+        "Engineering Co‑op participant",
+        "WAM 76.355 · GPA 3.155",
+        "Strong leadership and teamwork",
+        "Patient, positive communicator"
+      ]
+    },
+    {
+      "type": "section",
+      "headline": "Skills"
+    },
+    {
+      "type": "content",
+      "headline": "Technical Skills",
+      "bullets": [
+        "Structural, geotech, water, traffic",
+        "CAD: Civil3D, Solidworks",
+        "Analysis: SpaceGass, SkyCiv",
+        "Math tools: MATLAB, Excel",
+        "Standards: Australian structural codes",
+        "Microsoft Word, PowerPoint, Excel"
+      ]
+    },
+    {
+      "type": "content",
+      "headline": "Professional Skills",
+      "bullets": [
+        "Communication and leadership",
+        "Critical thinking and problem solving",
+        "Confidentiality and responsibility",
+        "Customer service under pressure",
+        "Willingness to learn",
+        "Resilience and respect"
+      ]
+    },
+    {
+      "type": "section",
+      "headline": "Experience"
+    },
+    {
+      "type": "content",
+      "headline": "Civil Engineer — Ace Reo Pty Ltd",
+      "subheadline": "Dandenong South, VIC • Dec 2025–Present",
+      "bullets": [
+        "Prepare estimates and bar schedules",
+        "Print tags and delivery tickets",
+        "Take off reinforcing steel quantities",
+        "Interpret drawings and specifications",
+        "Coordinate with builders and engineers",
+        "Prioritise schedules for on‑time delivery"
+      ]
+    },
+    {
+      "type": "content",
+      "headline": "Medical Receptionist — Watergardens Medical Centre",
+      "subheadline": "Taylors Lakes, VIC • Feb 2025–Present",
+      "bullets": [
+        "Update and manage patient files",
+        "Handle fax, email, EFTPOS",
+        "Liaise with patients and clinics",
+        "Protect confidential information",
+        "Deliver calm, clear communication"
+      ]
+    },
+    {
+      "type": "content",
+      "headline": "Tutoring Experience",
+      "subheadline": "Ezy Math Tutoring • Sep 2022–Present",
+      "bullets": [
+        "VCE and Year 10 mathematics",
+        "Explain concepts clearly",
+        "Build student confidence",
+        "Track progress and feedback",
+        "Adapt strategies to learners"
+      ]
+    },
+    {
+      "type": "content",
+      "headline": "Other Roles",
+      "subheadline": "Customer service and operations",
+      "bullets": [
+        "Coles — Team Member (Dec 2024–Feb 2025)",
+        "KFC — Front of House (Aug–Dec 2022)",
+        "AEC — Polling Assistant (May 2022, Oct 2023)",
+        "Jaycar — Sales Assistant (Dec 2021–Jun 2022)",
+        "KT Education — Maths Tutor (Dec 2022–Aug 2023)"
+      ]
+    },
+    {
+      "type": "section",
+      "headline": "Education & Credentials"
+    },
+    {
+      "type": "content",
+      "headline": "Education and Licences",
+      "bullets": [
+        "Monash — B. Civil Engineering (Hons)",
+        "Engineering Co‑op Program (2024)",
+        "VCE ATAR 96.7 (2021)",
+        "Working With Children Check — 2027",
+        "Provisional Driver Licence — 2030"
+      ]
+    },
+    {
+      "type": "content",
+      "headline": "Awards and Interests",
+      "bullets": [
+        "Year 11 Excellence Award (2020)",
+        "Science Excellence Award (2020)",
+        "Math Olympiad top individual (2015)",
+        "Chess Champion (2016)",
+        "Most Improved in Cricket (2017)",
+        "Interests: team sports, chess, STEM"
+      ]
+    },
+    {
+      "type": "closing",
+      "headline": "Thank you",
+      "subheadline": "Let’s connect",
+      "bullets": [
+        "Sunbury, VIC",
+        "shirsho03@gmail.com",
+        "+61 415 950 736"
+      ]
+    }
+  ]
+}
